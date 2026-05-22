@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { scroll-behavior: smooth; box-sizing: border-box; }
+  body {
+    font-family: 'Lato', sans-serif;
+    background-color: #faf7f0;
+    color: #1a2557;
+  }
+  h1, h2, h3, h4, h5 { font-family: 'Lato', sans-serif; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-school-gold text-school-navy font-bold py-3 px-8
+           border-2 border-school-gold hover:bg-transparent hover:text-school-gold
+           transition-all duration-300 uppercase tracking-widest text-sm cursor-pointer;
+  }
+  .btn-outline {
+    @apply inline-block bg-transparent text-white font-bold py-3 px-8
+           border-2 border-white hover:bg-white hover:text-school-navy
+           transition-all duration-300 uppercase tracking-widest text-sm cursor-pointer;
+  }
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #1a2557; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #d4a017; }
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease-out;
+}
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pattern-bg {
+  background-image: radial-gradient(circle at 1px 1px, rgba(212,160,23,0.12) 1px, transparent 0);
+  background-size: 36px 36px;
+}
+
